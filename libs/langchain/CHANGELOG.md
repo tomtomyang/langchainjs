@@ -1,5 +1,11 @@
 # langchain
 
+## 1.6.14
+
+### Patch Changes
+
+- [#12409](https://github.com/langchain-ai/langchainjs/pull/12409) [`77a5a29`](https://github.com/langchain-ai/langchainjs/commit/77a5a2957c780412f7a4b396ce8b6d5e05160b17) Thanks [@thushanth-bengre-langchain](https://github.com/thushanth-bengre-langchain)! - feat(langchain): add `providers` option to `initChatModel` to choose the chat model class for a provider
+
 ## 1.6.13
 
 ### Patch Changes
